@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dentis Clinic — Premium Dental Care | Your Perfect Smile Starts Here</title>
+  <meta name="description" content="Dentis Clinic offers world-class dental care with experienced specialists in cosmetic dentistry, implants, whitening, and more. Book your appointment today." />
+  <meta name="keywords" content="dental clinic, teeth whitening, dental implants, cosmetic dentistry, orthodontics, root canal" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">🦷</span>
+        <span class="logo-text">Dentis <span class="logo-accent">Clinic</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#doctors" class="nav-link">Our Team</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#booking" class="btn-nav-cta">Book Appointment</a>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="C:\Users\Yash Soni\.gemini\antigravity\brain\6a0fbf29-7c16-42fe-a082-7402807d6e9d\clinic_hero_1781476109983.png" alt="Dentis Clinic modern interior" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="hero-badge animate-fade-up" style="animation-delay:0.2s">
+          <span class="badge-dot"></span>
+          <span>Award-Winning Dental Care Since 2009</span>
+        </div>
+        <h1 class="hero-title animate-fade-up" style="animation-delay:0.4s">
+          Your Perfect<br/>
+          <span class="gradient-text">Smile</span> Starts Here
+        </h1>
+        <p class="hero-subtitle animate-fade-up" style="animation-delay:0.6s">
+          Experience world-class dental care with cutting-edge technology and compassionate specialists dedicated to transforming your smile.
+        </p>
+        <div class="hero-actions animate-fade-up" style="animation-delay:0.8s">
+          <a href="#booking" class="btn-primary">Book Free Consultation</a>
+          <a href="#services" class="btn-ghost">
+            <span class="play-icon">▶</span> Explore Services
+          </a>
+        </div>
+        <div class="hero-stats animate-fade-up" style="animation-delay:1s">
+          <div class="stat-item">
+            <span class="stat-num">10K+</span>
+            <span class="stat-label">Happy Patients</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">98%</span>
+            <span class="stat-label">Success Rate</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">15+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating Appointment Card -->
+      <div class="hero-booking-card animate-slide-left" style="animation-delay:0.5s">
+        <div class="booking-card-header">
+          <div class="booking-header-icon">📅</div>
+          <div>
+            <h3>Quick Appointment</h3>
+            <p>Get seen within 24 hours</p>
+          </div>
+        </div>
+        <form class="quick-book-form" id="quickBookForm">
+          <div class="form-group">
+            <label for="quickService">Select Service</label>
+            <select id="quickService" name="service">
+              <option value="">Choose a service...</option>
+              <option>Teeth Whitening</option>
+              <option>Dental Implants</option>
+              <option>Braces / Aligners</option>
+              <option>Root Canal</option>
+              <option>Kids Dentistry</option>
+              <option>Cosmetic Dentistry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="quickName">Your Name</label>
+            <input type="text" id="quickName" placeholder="Full name" />
+          </div>
+          <div class="form-group">
+            <label for="quickPhone">Phone Number</label>
+            <input type="tel" id="quickPhone" placeholder="+1 (555) 000-0000" />
+          </div>
+          <button type="submit" class="btn-book-now">Book Now — It's Free</button>
+        </form>
+        <div class="booking-card-footer">
+          <span>🔒 100% Confidential</span>
+          <span>⚡ Instant Confirmation</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Arrow -->
+    <a href="#services" class="scroll-arrow" aria-label="Scroll to services">
+      <div class="arrow-container">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M12 5v14M5 12l7 7 7-7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </a>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Specialties</span>
+        <h2 class="section-title">Comprehensive <span class="gradient-text">Dental Services</span></h2>
+        <p class="section-subtitle">From routine check-ups to full smile transformations — we have everything your smile needs under one roof.</p>
+      </div>
+      <div class="services-grid">
+        <!-- Service Cards -->
+        <div class="service-card" data-service="whitening">
+          <div class="service-card-inner">
+            <div class="service-icon-wrap">
+              <svg class="service-svg" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="32" r="30" fill="url(#grad1)"/>
+                <path d="M20 32c0-6.6 5.4-12 12-12s12 5.4 12 12c0 4-1.8 7.5-4.7 9.8C37.7 43.2 35 44 32 44s-5.7-.8-7.3-2.2C21.8 39.5 20 36 20 32z" fill="white" opacity="0.9"/>
+                <path d="M27 38c1.5 1.2 3.2 2 5 2s3.5-.8 5-2" stroke="#4DBDB1" stroke-width="2" stroke-linecap="round"/>
+                <defs><linearGradient id="grad1" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#4DBDB1"/><stop offset="1" stop-color="#1B3C6B"/></linearGradient></defs>
+              </svg>
+            </div>
+            <h3 class="service-name">Teeth Whitening</h3>
+            <p class="service-desc">Professional laser whitening treatments that brighten your smile by up to 10 shades in a single visit.</p>
+            <div class="service-meta">
+              <span class="service-price">From $199</span>
+              <span class="service-duration">⏱ 60 min</span>
+            </div>
+            <a href="#booking" class="service-cta">Book Now →</a>
+          </div>
+        </div>
+        <div class="service-card" data-service="implants">
+          <div class="service-card-inner">
+            <div class="service-icon-wrap">
+              <svg class="service-svg" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="32" r="30" fill="url(#grad2)"/>
+                <rect x="28" y="16" width="8" height="20" rx="4" fill="white" opacity="0.9"/>
+                <rect x="24" y="36" width="16" height="4" rx="2" fill="#4DBDB1"/>
+                <rect x="22" y="40" width="20" height="6" rx="3" fill="white" opacity="0.7"/>
+                <defs><linearGradient id="grad2" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#1B3C6B"/><stop offset="1" stop-color="#4DBDB1"/></linearGradient></defs>
+              </svg>
+            </div>
+            <h3 class="service-name">Dental Implants</h3>
+            <p class="service-desc">Permanent tooth replacement with titanium implants that look, feel and function like natural teeth.</p>
+            <div class="service-meta">
+              <span class="service-price">From $1,200</span>
+              <span class="service-duration">⏱ 2-3 visits</span>
+            </div>
+            <a href="#booking" class="service-cta">Book Now →</a>
+          </div>
+        </div>
+        <div class="service-card" data-service="braces">
+          <div class="service-card-inner">
+            <div class="service-icon-wrap">
+              <svg class="service-svg" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="32" r="30" fill="url(#grad3)"/>
+                <path d="M16 32 Q32 20 48 32 Q32 44 16 32z" fill="white" opacity="0.2"/>
+                <ellipse cx="22" cy="32" rx="4" ry="6" fill="white" opacity="0.9"/>
+                <ellipse cx="32" cy="32" rx="4" ry="7" fill="white"/>
+                <ellipse cx="42" cy="32" rx="4" ry="6" fill="white" opacity="0.9"/>
+                <line x1="16" y1="32" x2="48" y2="32" stroke="#4DBDB1" stroke-width="2.5"/>
+                <defs><linearGradient id="grad3" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#4DBDB1"/><stop offset="1" stop-color="#2980b9"/></linearGradient></defs>
+              </svg>
+            </div>
+            <h3 class="service-name">Braces / Aligners</h3>
+            <p class="service-desc">Traditional braces and invisible aligner systems to straighten your teeth with precision and comfort.</p>
+            <div class="service-meta">
+              <span class="service-price">From $2,500</span>
+              <span class="service-duration">⏱ 12-18 months</span>
+            </div>
+            <a href="#booking" class="service-cta">Book Now →</a>
+          </div>
+        </div>
+        <div class="service-card" data-service="rootcanal">
+          <div class="service-card-inner">
+            <div class="service-icon-wrap">
+              <svg class="service-svg" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="32" r="30" fill="url(#grad4)"/>
+                <path d="M20 22h24v8c0 6-4 12-12 14-8-2-12-8-12-14V22z" fill="white" opacity="0.9"/>
+                <path d="M28 34 Q30 40 32 42 Q34 40 36 34" stroke="#4DBDB1" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <defs><linearGradient id="grad4" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#e74c3c"/><stop offset="1" stop-color="#1B3C6B"/></linearGradient></defs>
+              </svg>
+            </div>
+            <h3 class="service-name">Root Canal</h3>
+            <p class="service-desc">Painless root canal therapy with advanced techniques to save your natural tooth and eliminate infection.</p>
+            <div class="service-meta">
+              <span class="service-price">From $800</span>
+              <span class="service-duration">⏱ 90 min</span>
+            </div>
+            <a href="#booking" class="service-cta">Book Now →</a>
+          </div>
+        </div>
+        <div class="service-card" data-service="kids">
+          <div class="service-card-inner">
+            <div class="service-icon-wrap">
+              <svg class="service-svg" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="32" r="30" fill="url(#grad5)"/>
+                <circle cx="32" cy="28" r="10" fill="white" opacity="0.9"/>
+                <path d="M18 46c0-7.7 6.3-14 14-14s14 6.3 14 14" stroke="white" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.9"/>
+                <circle cx="29" cy="25" r="1.5" fill="#1B3C6B"/>
+                <circle cx="35" cy="25" r="1.5" fill="#1B3C6B"/>
+                <path d="M28 31 Q32 34 36 31" stroke="#4DBDB1" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <defs><linearGradient id="grad5" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#f39c12"/><stop offset="1" stop-color="#4DBDB1"/></linearGradient></defs>
+              </svg>
+            </div>
+            <h3 class="service-name">Kids Dentistry</h3>
+            <p class="service-desc">Child-friendly dental care in a fun, fear-free environment designed to create positive dental experiences from the start.</p>
+            <div class="service-meta">
+              <span class="service-price">From $89</span>
+              <span class="service-duration">⏱ 45 min</span>
+            </div>
+            <a href="#booking" class="service-cta">Book Now →</a>
+          </div>
+        </div>
+        <div class="service-card" data-service="cosmetic">
+          <div class="service-card-inner">
+            <div class="service-icon-wrap">
+              <svg class="service-svg" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="32" r="30" fill="url(#grad6)"/>
+                <path d="M20 36c0-6.6 5.4-12 12-12s12 5.4 12 12" fill="white" opacity="0.9"/>
+                <path d="M14 28 L32 20 L50 28" stroke="#4DBDB1" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <path d="M24 36 Q26 42 32 44 Q38 42 40 36" fill="#4DBDB1" opacity="0.3"/>
+                <circle cx="20" cy="22" r="3" fill="white" opacity="0.6"/>
+                <circle cx="44" cy="22" r="3" fill="white" opacity="0.6"/>
+                <defs><linearGradient id="grad6" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#8e44ad"/><stop offset="1" stop-color="#4DBDB1"/></linearGradient></defs>
+              </svg>
+            </div>
+            <h3 class="service-name">Cosmetic Dentistry</h3>
+            <p class="service-desc">Complete smile makeovers with veneers, bonding, and gum contouring for a flawless, camera-ready smile.</p>
+            <div class="service-meta">
+              <span class="service-price">From $500</span>
+              <span class="service-duration">⏱ Custom</span>
+            </div>
+            <a href="#booking" class="service-cta">Book Now →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Before / After Slider -->
+      <div class="before-after-section">
+        <div class="section-header" style="margin-bottom: 2rem;">
+          <span class="section-tag">Real Transformations</span>
+          <h2 class="section-title">See the <span class="gradient-text">Difference</span></h2>
+          <p class="section-subtitle">Drag the slider to reveal the incredible transformations our patients have experienced.</p>
+        </div>
+
+        <div class="before-after-tabs">
+          <button class="ba-tab active" data-target="whitening-slider">Whitening Results</button>
+          <button class="ba-tab" data-target="implant-slider">Implant Results</button>
+        </div>
+
+        <div class="slider-container" id="whitening-slider">
+          <div class="before-after-slider">
+            <div class="ba-before">
+              <div class="ba-label">BEFORE</div>
+              <div class="ba-visual before-visual">
+                <div class="tooth-visual before-tooth">
+                  <svg viewBox="0 0 200 200" class="tooth-svg">
+                    <ellipse cx="100" cy="110" rx="55" ry="70" fill="#d4c89a" stroke="#c4b880" stroke-width="2"/>
+                    <ellipse cx="80" cy="85" rx="20" ry="28" fill="#c9bc8a"/>
+                    <ellipse cx="120" cy="85" rx="20" ry="28" fill="#c9bc8a"/>
+                    <ellipse cx="100" cy="95" rx="25" ry="35" fill="#d4c89a"/>
+                    <text x="100" y="165" text-anchor="middle" fill="#8a7a5a" font-size="13" font-weight="bold">Before</text>
+                  </svg>
+                </div>
+                <div class="ba-desc">Stained & Discolored<br/><small>Average shade B3</small></div>
+              </div>
+            </div>
+            <div class="ba-divider">
+              <div class="ba-handle">
+                <span>◀</span><span>▶</span>
+              </div>
+            </div>
+            <div class="ba-after">
+              <div class="ba-label">AFTER</div>
+              <div class="ba-visual after-visual">
+                <div class="tooth-visual after-tooth">
+                  <svg viewBox="0 0 200 200" class="tooth-svg">
+                    <ellipse cx="100" cy="110" rx="55" ry="70" fill="#f0f8ff" stroke="#d0e8f0" stroke-width="2"/>
+                    <ellipse cx="80" cy="85" rx="20" ry="28" fill="#e8f4fc"/>
+                    <ellipse cx="120" cy="85" rx="20" ry="28" fill="#e8f4fc"/>
+                    <ellipse cx="100" cy="95" rx="25" ry="35" fill="#f8fcff"/>
+                    <ellipse cx="90" cy="80" rx="6" ry="10" fill="white" opacity="0.6"/>
+                    <text x="100" y="165" text-anchor="middle" fill="#4DBDB1" font-size="13" font-weight="bold">After</text>
+                  </svg>
+                </div>
+                <div class="ba-desc">Brilliant White Smile<br/><small>10 shades brighter</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="ba-slider-track">
+            <input type="range" class="ba-range" min="0" max="100" value="50" id="whiteningRange" aria-label="Before/after slider">
+          </div>
+        </div>
+
+        <div class="slider-container hidden" id="implant-slider">
+          <div class="before-after-slider">
+            <div class="ba-before">
+              <div class="ba-label">BEFORE</div>
+              <div class="ba-visual before-visual">
+                <div class="ba-desc-large">
+                  <div class="tooth-gap-visual">
+                    <svg viewBox="0 0 200 120" class="gap-svg">
+                      <ellipse cx="70" cy="60" rx="30" ry="45" fill="#d4c89a" stroke="#c4b880" stroke-width="2"/>
+                      <ellipse cx="130" cy="60" rx="30" ry="45" fill="#d4c89a" stroke="#c4b880" stroke-width="2"/>
+                      <ellipse cx="100" cy="90" rx="10" ry="15" fill="#ffcccc" opacity="0.6"/>
+                    </svg>
+                    <p style="color:#999;font-size:13px">Missing tooth with gap</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="ba-divider">
+              <div class="ba-handle"><span>◀</span><span>▶</span></div>
+            </div>
+            <div class="ba-after">
+              <div class="ba-label">AFTER</div>
+              <div class="ba-visual after-visual">
+                <div class="ba-desc-large">
+                  <div class="tooth-gap-visual">
+                    <svg viewBox="0 0 200 120" class="gap-svg">
+                      <ellipse cx="70" cy="60" rx="30" ry="45" fill="#f0f8ff" stroke="#d0e8f0" stroke-width="2"/>
+                      <ellipse cx="100" cy="60" rx="30" ry="45" fill="#e8f4fc" stroke="#b0dce8" stroke-width="2"/>
+                      <ellipse cx="130" cy="60" rx="30" ry="45" fill="#f0f8ff" stroke="#d0e8f0" stroke-width="2"/>
+                      <line x1="100" y1="105" x2="100" y2="115" stroke="#aaa" stroke-width="3"/>
+                      <rect x="93" y="108" width="14" height="8" rx="3" fill="#ccc"/>
+                    </svg>
+                    <p style="color:#4DBDB1;font-size:13px">Natural-looking implant</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="ba-slider-track">
+            <input type="range" class="ba-range" min="0" max="100" value="50" id="implantRange" aria-label="Before/after slider">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== APPOINTMENT BOOKING ===== -->
+  <section class="booking-section" id="booking">
+    <div class="booking-bg-pattern"></div>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag light">Book Appointment</span>
+        <h2 class="section-title light">Schedule Your <span class="gradient-text-light">Visit</span></h2>
+        <p class="section-subtitle light">Easy 4-step booking process. Get confirmation instantly.</p>
+      </div>
+
+      <!-- Step Indicators -->
+      <div class="booking-steps" id="bookingSteps">
+        <div class="step-indicator active" data-step="1">
+          <div class="step-circle">1</div>
+          <span class="step-label">Service</span>
+        </div>
+        <div class="step-line"></div>
+        <div class="step-indicator" data-step="2">
+          <div class="step-circle">2</div>
+          <span class="step-label">Doctor</span>
+        </div>
+        <div class="step-line"></div>
+        <div class="step-indicator" data-step="3">
+          <div class="step-circle">3</div>
+          <span class="step-label">Date & Time</span>
+        </div>
+        <div class="step-line"></div>
+        <div class="step-indicator" data-step="4">
+          <div class="step-circle">4</div>
+          <span class="step-label">Your Details</span>
+        </div>
+      </div>
+
+      <!-- Booking Form -->
+      <div class="booking-form-container">
+
+        <!-- Step 1: Service Selection -->
+        <div class="booking-step-content active" id="step1">
+          <h3 class="step-heading">Choose Your Service</h3>
+          <div class="service-selection-grid">
+            <label class="service-select-card">
+              <input type="radio" name="bookService" value="Teeth Whitening" />
+              <div class="ss-card-inner">
+                <span class="ss-icon">✨</span>
+                <span class="ss-name">Teeth Whitening</span>
+                <span class="ss-price">From $199</span>
+              </div>
+            </label>
+            <label class="service-select-card">
+              <input type="radio" name="bookService" value="Dental Implants" />
+              <div class="ss-card-inner">
+                <span class="ss-icon">🦷</span>
+                <span class="ss-name">Dental Implants</span>
+                <span class="ss-price">From $1,200</span>
+              </div>
+            </label>
+            <label class="service-select-card">
+              <input type="radio" name="bookService" value="Braces / Aligners" />
+              <div class="ss-card-inner">
+                <span class="ss-icon">😁</span>
+                <span class="ss-name">Braces / Aligners</span>
+                <span class="ss-price">From $2,500</span>
+              </div>
+            </label>
+            <label class="service-select-card">
+              <input type="radio" name="bookService" value="Root Canal" />
+              <div class="ss-card-inner">
+                <span class="ss-icon">🔬</span>
+                <span class="ss-name">Root Canal</span>
+                <span class="ss-price">From $800</span>
+              </div>
+            </label>
+            <label class="service-select-card">
+              <input type="radio" name="bookService" value="Kids Dentistry" />
+              <div class="ss-card-inner">
+                <span class="ss-icon">👶</span>
+                <span class="ss-name">Kids Dentistry</span>
+                <span class="ss-price">From $89</span>
+              </div>
+            </label>
+            <label class="service-select-card">
+              <input type="radio" name="bookService" value="Cosmetic Dentistry" />
+              <div class="ss-card-inner">
+                <span class="ss-icon">💎</span>
+                <span class="ss-name">Cosmetic Dentistry</span>
+                <span class="ss-price">From $500</span>
+              </div>
+            </label>
+          </div>
+          <div class="step-nav">
+            <button class="btn-next" onclick="nextStep(1)">Continue to Doctor Selection →</button>
+          </div>
+        </div>
+
+        <!-- Step 2: Doctor Selection -->
+        <div class="booking-step-content" id="step2">
+          <h3 class="step-heading">Choose Your Doctor</h3>
+          <div class="doctor-select-grid">
+            <label class="doctor-select-card">
+              <input type="radio" name="bookDoctor" value="Dr. Sarah Mitchell" />
+              <div class="ds-card-inner">
+                <div class="ds-avatar">
+                  <img src="C:\Users\Yash Soni\.gemini\antigravity\brain\6a0fbf29-7c16-42fe-a082-7402807d6e9d\doctor_1_1781476121652.png" alt="Dr. Sarah Mitchell" />
+                </div>
+                <div class="ds-info">
+                  <h4>Dr. Sarah Mitchell</h4>
+                  <p>Cosmetic & General Dentistry</p>
+                  <div class="ds-stars">★★★★★ 4.9</div>
+                  <span class="available-badge">Available Today</span>
+                </div>
+              </div>
+            </label>
+            <label class="doctor-select-card">
+              <input type="radio" name="bookDoctor" value="Dr. James Rahman" />
+              <div class="ds-card-inner">
+                <div class="ds-avatar">
+                  <img src="C:\Users\Yash Soni\.gemini\antigravity\brain\6a0fbf29-7c16-42fe-a082-7402807d6e9d\doctor_2_1781476134876.png" alt="Dr. James Rahman" />
+                </div>
+                <div class="ds-info">
+                  <h4>Dr. James Rahman</h4>
+                  <p>Orthodontics & Implants</p>
+                  <div class="ds-stars">★★★★★ 4.8</div>
+                  <span class="available-badge">Available Today</span>
+                </div>
+              </div>
+            </label>
+            <label class="doctor-select-card">
+              <input type="radio" name="bookDoctor" value="Dr. Robert Chen" />
+              <div class="ds-card-inner">
+                <div class="ds-avatar">
+                  <img src="C:\Users\Yash Soni\.gemini\antigravity\brain\6a0fbf29-7c16-42fe-a082-7402807d6e9d\doctor_3_1781476147488.png" alt="Dr. Robert Chen" />
+                </div>
+                <div class="ds-info">
+                  <h4>Dr. Robert Chen</h4>
+                  <p>Oral Surgery & Endodontics</p>
+                  <div class="ds-stars">★★★★☆ 4.7</div>
+                </div>
+              </div>
+            </label>
+            <label class="doctor-select-card">
+              <input type="radio" name="bookDoctor" value="Dr. Priya Nair" />
+              <div class="ds-card-inner">
+                <div class="ds-avatar">
+                  <img src="C:\Users\Yash Soni\.gemini\antigravity\brain\6a0fbf29-7c16-42fe-a082-7402807d6e9d\doctor_4_1781476161687.png" alt="Dr. Priya Nair" />
+                </div>
+                <div class="ds-info">
+                  <h4>Dr. Priya Nair</h4>
+                  <p>Pediatric Dentistry</p>
+                  <div class="ds-stars">★★★★★ 5.0</div>
+                  <span class="available-badge">Available Today</span>
+                </div>
+              </div>
+            </label>
+          </div>
+          <div class="step-nav">
+            <button class="btn-back" onclick="prevStep(2)">← Back</button>
+            <button class="btn-next" onclick="nextStep(2)">Continue to Date & Time →</button>
+          </div>
+        </div>
+
+        <!-- Step 3: Date & Time -->
+        <div class="booking-step-content" id="step3">
+          <h3 class="step-heading">Select Date & Time</h3>
+          <div class="datetime-picker">
+            <!-- Calendar -->
+            <div class="calendar-section">
+              <div class="calendar-header">
+                <button class="cal-nav" id="prevMonth" aria-label="Previous month">‹</button>
+                <h4 class="cal-title" id="calTitle"></h4>
+                <button class="cal-nav" id="nextMonth" aria-label="Next month">›</button>
+              </div>
+              <div class="calendar-weekdays">
+                <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+              </div>
+              <div class="calendar-grid" id="calendarGrid"></div>
+            </div>
+            <!-- Time Slots -->
+            <div class="time-section">
+              <h4 class="time-heading">Available Times <span id="selectedDateDisplay"></span></h4>
+              <div class="time-grid" id="timeGrid">
+                <p class="time-placeholder">← Select a date to see available times</p>
+              </div>
+              <div class="time-legend">
+                <span class="legend-item"><span class="legend-dot available"></span>Available</span>
+                <span class="legend-item"><span class="legend-dot booked"></span>Booked</span>
+                <span class="legend-item"><span class="legend-dot selected"></span>Selected</span>
+              </div>
+            </div>
+          </div>
+          <div class="step-nav">
+            <button class="btn-back" onclick="prevStep(3)">← Back</button>
+            <button class="btn-next" onclick="nextStep(3)">Continue to Your Details →</button>
+          </div>
+        </div>
+
+        <!-- Step 4: Patient Details -->
+        <div class="booking-step-content" id="step4">
+          <h3 class="step-heading">Enter Your Details</h3>
+          <div class="patient-form">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="patFirstName">First Name *</label>
+                <input type="text" id="patFirstName" placeholder="John" required />
+              </div>
+              <div class="form-field">
+                <label for="patLastName">Last Name *</label>
+                <input type="text" id="patLastName" placeholder="Smith" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="patEmail">Email Address *</label>
+                <input type="email" id="patEmail" placeholder="john@example.com" required />
+              </div>
+              <div class="form-field">
+                <label for="patPhone2">Phone Number *</label>
+                <input type="tel" id="patPhone2" placeholder="+1 (555) 000-0000" required />
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="patAge">Age</label>
+              <input type="number" id="patAge" placeholder="25" min="1" max="120" />
+            </div>
+            <div class="form-field">
+              <label for="patNotes">Additional Notes (optional)</label>
+              <textarea id="patNotes" rows="3" placeholder="Any specific concerns or medical history we should know about..."></textarea>
+            </div>
+            <div class="consent-check">
+              <label class="checkbox-label">
+                <input type="checkbox" id="consentCheck" />
+                <span class="checkmark"></span>
+                I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+              </label>
+            </div>
+          </div>
+          <div class="step-nav">
+            <button class="btn-back" onclick="prevStep(4)">← Back</button>
+            <button class="btn-submit" id="submitBtn" onclick="submitBooking()">Confirm Appointment 🎉</button>
+          </div>
+        </div>
+
+        <!-- Confirmation Screen -->
+        <div class="booking-step-content" id="stepConfirm">
+          <div class="confirmation-screen">
+            <div class="confirm-icon">✅</div>
+            <h3>Appointment Confirmed!</h3>
+            <p class="confirm-subtitle">We've sent a confirmation to your email. See you soon!</p>
+            <div class="booking-summary" id="bookingSummary"></div>
+            <div class="confirm-actions">
+              <button class="btn-primary" onclick="addToCalendar()">Add to Calendar</button>
+              <button class="btn-ghost-dark" onclick="resetBooking()">Book Another</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DOCTORS SECTION ===== -->
+  <section class="doctors-section" id="doctors">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Team</span>
+        <h2 class="section-title">Meet Our <span class="gradient-text">Expert Doctors</span></h2>
+        <p class="section-subtitle">Highly qualified specialists with years of experience and a passion for exceptional patient care.</p>
+      </div>
+      <div class="doctors-grid">
+        <!-- Doctor 1 -->
+        <div class="doctor-card" onclick="openDoctorModal('doctor1')">
+          <div class="doctor-photo-wrap">
+            <img src="C:\Users\Yash Soni\.gemini\antigravity\brain\6a0fbf29-7c16-42fe-a082-7402807d6e9d\doctor_1_1781476121652.png" alt="Dr. Sarah Mitchell" class="doctor-photo" />
+            <span class="avail-badge today">Available Today</span>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Sarah Mitchell</h3>
+            <p class="doctor-spec">Cosmetic & General Dentistry</p>
+            <div class="doctor-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-num">4.9</span>
+              <span class="total-patients">• 2,840 patients</span>
+            </div>
+            <div class="doctor-tags">
+              <span class="tag">Whitening</span>
+              <span class="tag">Veneers</span>
+              <span class="tag">Bonding</span>
+            </div>
+            <button class="btn-view-profile">View Full Profile</button>
+          </div>
+        </div>
+
+        <!-- Doctor 2 -->
+        <div class="doctor-card" onclick="openDoctorModal('doctor2')">
+          <div class="doctor-photo-wrap">
+            <img src="C:\Users\Yash Soni\.gemini\antigravity\brain\6a0fbf29-7c16-42fe-a082-7402807d6e9d\doctor_2_1781476134876.png" alt="Dr. James Rahman" class="doctor-photo" />
+            <span class="avail-badge today">Available Today</span>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. James Rahman</h3>
+            <p class="doctor-spec">Orthodontics & Implants</p>
+            <div class="doctor-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-num">4.8</span>
+              <span class="total-patients">• 3,120 patients</span>
+            </div>
+            <div class="doctor-tags">
+              <span class="tag">Implants</span>
+              <span class="tag">Aligners</span>
+              <span class="tag">Braces</span>
+            </div>
+            <button class="btn-view-profile">View Full Profile</button>
+          </div>
+        </div>
+
+        <!-- Doctor 3 -->
+        <div class="doctor-card" onclick="openDoctorModal('doctor3')">
+          <div class="doctor-photo-wrap">
+            <img src="C:\Users\Yash Soni\.gemini\antigravity\brain\6a0fbf29-7c16-42fe-a082-7402807d6e9d\doctor_3_1781476147488.png" alt="Dr. Robert Chen" class="doctor-photo" />
+            <span class="avail-badge tomorrow">Next Available: Tue</span>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Robert Chen</h3>
+            <p class="doctor-spec">Oral Surgery & Endodontics</p>
+            <div class="doctor-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-num">4.7</span>
+              <span class="total-patients">• 4,250 patients</span>
+            </div>
+            <div class="doctor-tags">
+              <span class="tag">Root Canal</span>
+              <span class="tag">Extractions</span>
+              <span class="tag">Surgery</span>
+            </div>
+            <button class="btn-view-profile">View Full Profile</button>
+          </div>
+        </div>
+
+        <!-- Doctor 4 -->
+        <div class="doctor-card" onclick="openDoctorModal('doctor4')">
+          <div class="doctor-photo-wrap">
+            <img src="C:\Users\Yash Soni\.gemini\antigravity\brain\6a0fbf29-7c16-42fe-a082-7402807d6e9d\doctor_4_1781476161687.png" alt="Dr. Priya Nair" class="doctor-photo" />
+            <span class="avail-badge today">Available Today</span>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Priya Nair</h3>
+            <p class="doctor-spec">Pediatric Dentistry</p>
+            <div class="doctor-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-num">5.0</span>
+              <span class="total-patients">• 1,980 patients</span>
+            </div>
+            <div class="doctor-tags">
+              <span class="tag">Kids Care</span>
+              <span class="tag">Preventive</span>
+              <span class="tag">Sealants</span>
+            </div>
+            <button class="btn-view-profile">View Full Profile</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctor Modal -->
+  <div class="modal-overlay" id="doctorModal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeDoctorModal()">✕</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- ===== CLINIC STATS ===== -->
+  <section class="stats-section" id="stats">
+    <div class="stats-bg"></div>
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card" data-count="10000" data-suffix="+">
+          <div class="stat-icon">😊</div>
+          <div class="stat-number" id="stat1">0</div>
+          <div class="stat-label-big">Happy Patients</div>
+          <p class="stat-desc">Smiles transformed across our clinics</p>
+        </div>
+        <div class="stat-card" data-count="15" data-suffix=" Yrs">
+          <div class="stat-icon">🏆</div>
+          <div class="stat-number" id="stat2">0</div>
+          <div class="stat-label-big">Years of Excellence</div>
+          <p class="stat-desc">Trusted dental care since 2009</p>
+        </div>
+        <div class="stat-card" data-count="98" data-suffix="%">
+          <div class="stat-icon">⭐</div>
+          <div class="stat-number" id="stat3">0</div>
+          <div class="stat-label-big">Success Rate</div>
+          <p class="stat-desc">Across all procedures performed</p>
+        </div>
+        <div class="stat-card" data-count="4" data-suffix="">
+          <div class="stat-icon">🥇</div>
+          <div class="stat-number" id="stat4">0</div>
+          <div class="stat-label-big">Award-Winning Doctors</div>
+          <p class="stat-desc">Nationally recognized specialists</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="reviews-section" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Patient Reviews</span>
+        <h2 class="section-title">What Our Patients <span class="gradient-text">Say</span></h2>
+        <div class="google-badge">
+          <div class="google-logo">G</div>
+          <div class="google-info">
+            <span class="google-rating">4.9 ★★★★★</span>
+            <span class="google-count">Based on 847 Google Reviews</span>
+          </div>
+          <span class="verified-badge">Verified</span>
+        </div>
+      </div>
+
+      <div class="testimonials-wrapper">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <!-- Testimonials inserted by JS -->
+        </div>
+        <div class="testimonial-controls">
+          <button class="tc-btn" id="prevTestimonial" aria-label="Previous testimonial">‹</button>
+          <div class="tc-dots" id="tcDots"></div>
+          <button class="tc-btn" id="nextTestimonial" aria-label="Next testimonial">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LOCATION & CONTACT ===== -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Find Us</span>
+        <h2 class="section-title">Visit Our <span class="gradient-text">Clinic</span></h2>
+      </div>
+      <div class="contact-grid">
+        <!-- Map Embed -->
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215573291865!2d-73.98784368459482!3d40.75773597932683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1623456789!5m2!1sen!2sus"
+            width="100%"
+            height="100%"
+            style="border:0;border-radius:16px;"
+            allowfullscreen=""
+            loading="lazy"
+            title="Dentis Clinic location map"
+          ></iframe>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <div class="contact-card">
+            <h3>Dentis Clinic</h3>
+            <p class="clinic-address">📍 123 Park Avenue, Suite 500<br/>New York, NY 10022</p>
+            <a href="tel:+12125550180" class="call-button" id="callButton">
+              <span class="call-icon">📞</span>
+              <div>
+                <span class="call-label">Call Us Now</span>
+                <span class="call-number">+1 (212) 555-0180</span>
+              </div>
+            </a>
+            <a href="mailto:hello@dentisclinic.com" class="email-button">
+              ✉️ hello@dentisclinic.com
+            </a>
+          </div>
+
+          <!-- Hours Table -->
+          <div class="hours-card">
+            <h4>🕐 Clinic Hours</h4>
+            <table class="hours-table" id="hoursTable">
+              <tr data-day="1"><td>Monday</td><td>9:00 AM – 7:00 PM</td><td class="today-tag"></td></tr>
+              <tr data-day="2"><td>Tuesday</td><td>9:00 AM – 7:00 PM</td><td class="today-tag"></td></tr>
+              <tr data-day="3"><td>Wednesday</td><td>9:00 AM – 7:00 PM</td><td class="today-tag"></td></tr>
+              <tr data-day="4"><td>Thursday</td><td>9:00 AM – 7:00 PM</td><td class="today-tag"></td></tr>
+              <tr data-day="5"><td>Friday</td><td>8:00 AM – 6:00 PM</td><td class="today-tag"></td></tr>
+              <tr data-day="6"><td>Saturday</td><td>9:00 AM – 4:00 PM</td><td class="today-tag"></td></tr>
+              <tr data-day="0"><td>Sunday</td><td class="closed">Closed</td><td class="today-tag"></td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">🦷 Dentis <span>Clinic</span></div>
+          <p>Transforming smiles and changing lives since 2009. Your trusted partner in comprehensive dental care.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="Instagram">in</a>
+            <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+            <a href="#" class="social-link" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h5>Services</h5>
+          <a href="#services">Teeth Whitening</a>
+          <a href="#services">Dental Implants</a>
+          <a href="#services">Braces & Aligners</a>
+          <a href="#services">Root Canal</a>
+          <a href="#services">Cosmetic Dentistry</a>
+        </div>
+        <div class="footer-links">
+          <h5>Clinic</h5>
+          <a href="#doctors">Our Team</a>
+          <a href="#reviews">Patient Reviews</a>
+          <a href="#booking">Book Appointment</a>
+          <a href="#contact">Contact Us</a>
+          <a href="#">Patient Portal</a>
+        </div>
+        <div class="footer-links">
+          <h5>Legal</h5>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">HIPAA Notice</a>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Dentis Clinic. All rights reserved. | Designed with ❤️ for your smile.</p>
+        <div class="footer-certs">
+          <span class="cert-badge">ADA Member</span>
+          <span class="cert-badge">ISO 9001</span>
+          <span class="cert-badge">HIPAA Compliant</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/12125550180" class="whatsapp-btn" id="whatsappBtn" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="white" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="whatsapp-label">Chat with us</span>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>
